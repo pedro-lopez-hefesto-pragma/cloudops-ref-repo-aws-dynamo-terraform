@@ -615,7 +615,7 @@ dynamo_config = {
 **Notas sobre Timeouts:**
 - Opcional (`null` por defecto): sin `timeouts`, o con todos sus valores en `null`, no se genera el bloque y el plan es idéntico al de versiones anteriores
 - Cada valor (`create`, `update`, `delete`) es opcional; los no definidos usan el default del provider
-- Formato de duración de Go (`"30m"`, `"1h"`, `"1h30m"`, `"90s"`); otro formato falla en la validación
+- Formato `<número><unidad>` con unidades `ns`, `us`, `ms`, `s`, `m`, `h` (`"30m"`, `"1h30m"`, `"90s"`); otro formato falla en la validación
 
 ## Requirements
 

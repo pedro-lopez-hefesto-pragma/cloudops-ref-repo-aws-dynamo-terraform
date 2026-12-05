@@ -18,6 +18,10 @@ Nuevo atributo opcional `timeouts` (`create`, `update`, `delete`) en `dynamo_con
 - Valores en formato de duración de Go (`"60m"`, `"1h30m"`); se validan en tiempo de plan
 - Sin `timeouts` (o con todos sus valores en `null`) no se genera el bloque
 
+#### Formato
+
+Se aplicó `terraform fmt` a `variables.tf`: realinea 7 comentarios de `lambda_triggers` (solo espacios, sin cambios de código). El repo pasa `terraform fmt -check -recursive`.
+
 #### Tests
 
 Nueva carpeta `tests/` con `terraform test` y `mock_provider` (sin credenciales de AWS): `backcompat.tftest.hcl` (claves de `for_each`, nombres físicos, `key_schema` en orden, LSI, stream, TTL, PITR, SSE y autoscaling sin usar lo nuevo) y `timeouts.tftest.hcl`.
